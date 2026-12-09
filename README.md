@@ -1,7 +1,7 @@
 # hc-work-history
 
 [![shōmei](https://img.shields.io/badge/generated_by-shōmei-blueviolet?style=for-the-badge)](https://github.com/petarran/shomei)
-[![commits](https://img.shields.io/badge/commits-46-green?style=for-the-badge)](https://github.com/Toavina-H/hc-work-history)
+[![commits](https://img.shields.io/badge/commits-195-green?style=for-the-badge)](https://github.com/Toavina-H/hc-work-history)
 
 > **proof of work** - this repository mirrors verified contributions without exposing proprietary code
 
@@ -17,8 +17,8 @@ i've been shipping code at `hc-work`, but all those contributions were tied to m
 
 ## stats
 
-- **46 commits** mirrored from my work repo
-- **date range**: 2026-05-04 → 2026-05-29
+- **195 commits** mirrored from my work repo
+- **date range**: 2025-10-10 → 2026-08-26
 - **zero code leaked** - only commit timestamps were used
 - **fully automated** - generated in seconds
 
